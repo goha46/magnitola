@@ -1,0 +1,33 @@
+[versions]
+agp = "8.8.0"  # Было 8.9.1
+compileSdk = "35"  # Для AGP 8.8.0 лучше использовать 35
+minSdk = "24"
+targetSdk = "35"  # Было 36
+
+# Остальные версии оставляем как есть
+appcompat = "1.7.0"
+material = "1.12.0"
+activity = "1.9.3"
+constraintlayout = "2.2.1"
+recyclerview = "1.3.2"
+cardview = "1.0.0"
+media = "1.7.0"
+junit = "4.13.2"
+extJunit = "1.1.5"
+espresso = "3.5.1"
+
+[libraries]
+android-gradle-plugin = { module = "com.android.tools.build:gradle", version.ref = "agp" }
+appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
+material = { module = "com.google.android.material:material", version.ref = "material" }
+activity = { module = "androidx.activity:activity", version.ref = "activity" }
+constraintlayout = { module = "androidx.constraintlayout:constraintlayout", version.ref = "constraintlayout" }
+recyclerview = { module = "androidx.recyclerview:recyclerview", version.ref = "recyclerview" }
+cardview = { module = "androidx.cardview:cardview", version.ref = "cardview" }
+media = { module = "androidx.media:media", version.ref = "media" }
+junit = { module = "junit:junit", version.ref = "junit" }
+extJunit = { module = "androidx.test.ext:junit", version.ref = "extJunit" }
+espresso = { module = "androidx.test.espresso:espresso-core", version.ref = "espresso" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
